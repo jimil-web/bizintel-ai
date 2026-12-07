@@ -1,0 +1,7 @@
+/signup /index.html 200
+/signin /index.html 200
+/dashboard /index.html 200
+/import /index.html 200
+/operations /index.html 200
+/reports /index.html 200
+/reports/:id /index.html 200

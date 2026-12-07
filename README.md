@@ -98,3 +98,7 @@ npm run build
 ```
 
 The checks cover spreadsheet parsing, calculations, persistence, account creation, sign-in, private report access across separate accounts, and sign-out. The built frontend is written to `frontend/dist/`.
+
+## Use Netlify for the website
+
+Keep the existing Render service for FastAPI and SQLite. Import the GitHub repository in Netlify and select the branch containing `netlify.toml`. In Netlify's environment settings, set `BIZINTEL_API_ORIGIN` to the exact HTTPS address of the Render service, with no path. Give it Functions scope if Netlify shows a scope selector. Deploy the site and test signup, sign-out, uploads, and opening a saved report from its Netlify URL. The two addresses have separate browser sessions and use the same account database. Render's storage and service limits still apply.
