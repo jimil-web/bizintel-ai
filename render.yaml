@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: bizintel-ai
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health

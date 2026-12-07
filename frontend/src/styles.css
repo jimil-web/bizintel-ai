@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --color-navy: #0b1b38;
+  --color-ink: #14243e;
+  --color-muted: #50617a;
+  --color-accent: #275bd9;
+  --color-line: #dce5f1;
+}
+
+@layer base {
+  body { @apply bg-slate-50 text-ink antialiased; }
+  :focus-visible { @apply outline-2 outline-offset-4 outline-accent; }
+  main:focus { outline: none; }
+}
+
+@layer components {
+  .shell { @apply mx-auto w-full max-w-[75rem] px-5 sm:px-8 lg:px-10; }
+
+  .nav-link {
+    @apply inline-flex min-h-10 items-center rounded-lg px-2.5 text-sm font-semibold text-muted hover:bg-slate-100;
+  }
+
+  .nav-link[aria-current="page"] { @apply bg-blue-50 text-blue-800; }
+
+  .skip-link {
+    @apply fixed top-3 left-3 z-10 -translate-y-20 rounded-lg bg-white px-4 py-2 font-semibold focus:translate-y-0;
+  }
+
+  .button { @apply inline-flex min-h-11 cursor-pointer items-center justify-center rounded-lg px-5 py-2.5 text-sm font-bold; }
+
+  .hero {
+    background: radial-gradient(ellipse at 94% 15%, #203f79, transparent 57%), #0b1b38;
+  }
+
+  .hero .button:focus-visible { outline-color: white; }
+
+  .panel { @apply rounded-2xl border border-line bg-white; }
+}

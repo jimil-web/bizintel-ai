@@ -1,0 +1,13 @@
+.git
+.DS_Store
+**/.DS_Store
+**/node_modules
+**/dist
+**/.venv
+**/__pycache__
+**/.pytest_cache
+backend/data
+backend/tests
+**/.env
+**/.env.*
+**/.vite
