@@ -23,11 +23,11 @@ export PATH="/opt/homebrew/opt/node@22/bin:/opt/homebrew/opt/python@3.13/libexec
 ### Build and run from one Terminal tab
 
 ```sh
-cd "/Users/jimilinamdar/Documents/Codex/2026-12-07/referenced-chatgpt-conversation-this-is-an/outputs/bizintel-ai/frontend"
+cd "frontend"
 npm ci
 npm run build
 
-cd "/Users/jimilinamdar/Documents/Codex/2026-12-07/referenced-chatgpt-conversation-this-is-an/outputs/bizintel-ai/backend"
+cd "backend"
 python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements-dev.txt
 .venv/bin/python -m app.release
@@ -40,14 +40,14 @@ Open [Create account](http://127.0.0.1:8080/signup) to set up your first local a
 Start FastAPI in one tab.
 
 ```sh
-cd "/Users/jimilinamdar/Documents/Codex/2026-12-07/referenced-chatgpt-conversation-this-is-an/outputs/bizintel-ai/backend"
+cd "backend"
 .venv/bin/python -m uvicorn app.main:app --host 127.0.0.1 --port 8000 --reload
 ```
 
 Start React in a second tab with **Command–T**.
 
 ```sh
-cd "/Users/jimilinamdar/Documents/Codex/2026-12-07/referenced-chatgpt-conversation-this-is-an/outputs/bizintel-ai/frontend"
+cd "frontend"
 npm run dev
 ```
 
@@ -89,10 +89,10 @@ For another Docker host, terminate HTTPS at your reverse proxy, set `BIZINTEL_OR
 ## Run the checks
 
 ```sh
-cd "/Users/jimilinamdar/Documents/Codex/2026-12-07/referenced-chatgpt-conversation-this-is-an/outputs/bizintel-ai/backend"
+cd "backend"
 .venv/bin/python -m pytest -q
 
-cd "/Users/jimilinamdar/Documents/Codex/2026-12-07/referenced-chatgpt-conversation-this-is-an/outputs/bizintel-ai/frontend"
+cd "frontend"
 npm test
 npm run build
 ```
